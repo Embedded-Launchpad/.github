@@ -1,27 +1,53 @@
 [![Embedded Launchpad](https://raw.githubusercontent.com/Embedded-Launchpad/.github/main/profile/launchpad.svg)](https://embeddedlaunchpad.com/)
 
+**[Boards](https://embeddedlaunchpad.com/boards)　 [Learn](https://embeddedlaunchpad.com/learn)　 [Designs](https://embeddedlaunchpad.com/reference-designs)　 [Docs](https://embeddedlaunchpad.com/docs)　 [Community](https://embeddedlaunchpad.com/questions)　 [Universities](https://embeddedlaunchpad.com/universities)**
+
 # Welcome to Embedded Launchpad
 
-Learn FPGA design and embedded software by running a design on an AMD board, changing it and checking the result. Start with the guide for your board, or [compare the boards](https://embeddedlaunchpad.com/docs/an001-choosing-a-board) if you’re still choosing hardware.
+Choose your board to find a course, or follow the same digital signal processing labs across five AMD platforms.
 
-## What’s on your bench?
+## Supported boards
 
-| Board | Get connected | Try this next |
+| Board | AMD device | Courses |
 | --- | --- | --- |
-| **Explorer Board** | [Power and program over USB-C](https://embeddedlaunchpad.com/docs/an002-explorer-usb-c-power-programming) | Double the terminal count of an LED counter. Predict the new blink rate before you program it. |
-| **AUBoard** | [Bring up the GTH transceivers](https://embeddedlaunchpad.com/docs/an004-auboard-gth-bring-up) | Run a loopback test and check the error count after the link locks. |
-| **ZUBoard 1CG** | [Boot PetaLinux from microSD](https://embeddedlaunchpad.com/docs/an003-zuboard-petalinux-sd-boot) | Log in over the serial console and use `uname -a` to identify the running kernel. |
+| Explorer Board | Artix UltraScale+ AU7P | [DSP](#dsp-course) |
+| AUBoard 15P | Artix UltraScale+ AU15P | [AUBoard 15P Labs](#auboard-15p-labs) · [DSP](#dsp-course) |
+| ZUBoard 1CG | Zynq UltraScale+ MPSoC ZU1CG | [ZUBoard 1CG Labs](#zuboard-1cg-labs) · [DSP](#dsp-course) |
+| Astria S7-50 | Spartan-7 S7-50 | [DSP](#dsp-course) |
+| Astria S7-6 | Spartan-7 S7-6 | [DSP](#dsp-course) |
+
+## Courses
+
+The three course repositories are private. Sign in with the GitHub account that has course access to open them. The board guides below are public.
+
+### DSP Course
+
+**12 labs · All five boards · Vivado 2026.2**
+
+Generate your first signal, explore fixed-point arithmetic and build filters and frequency analysers. Simulate your VHDL, check timing in Vivado IP Integrator and use Python to compare FPGA outputs with expected results.
+
+[Open the DSP course](https://github.com/Embedded-Launchpad/DSP-Course) · [Explorer USB-C setup](https://embeddedlaunchpad.com/docs/an002-explorer-usb-c-power-programming)
+
+### AUBoard 15P Labs
+
+**6 labs · Artix UltraScale+**
+
+Start by inverting an image over Ethernet. Explore QSPI recovery, measure an SFP+ loopback, test FMC GPIO, pass video through HDMI and build a PCIe Gen4 endpoint.
+
+[Open the AUBoard course](https://github.com/Embedded-Launchpad/AU-Board-Course) · [GTH transceiver guide](https://embeddedlaunchpad.com/docs/an004-auboard-gth-bring-up)
+
+### ZUBoard 1CG Labs
+
+**5 labs · Standalone Arm Cortex-A53 applications**
+
+Access FPGA block RAM from the processor, read the board temperature and control an RGB LED from a push button. Build a stopwatch with an AXI Timer, then process images over Gigabit Ethernet.
+
+[Open the ZUBoard course](https://github.com/Embedded-Launchpad/ZU-Board-Course) · [ZUBoard setup and tools](https://embeddedlaunchpad.com/docs/zuboard-1cg-course-labs)
 
 ## Two ways to learn
 
-**Traditional development.** Write the RTL or embedded software yourself. Predict what the design should do, simulate it, then compare the hardware output with your prediction.
+**Traditional development** · Write the RTL or software, predict the result and check it in simulation and on the board.
 
-**AI-assisted development.** Ask an assistant to draft a UART transmitter and a testbench. Check the waveform yourself. At 115,200 baud, does each bit last about 8.68 microseconds?
+**AI-assisted development** · Use an assistant to draft a design or testbench, then review the code and test it against your own predictions.
 
-[Browse the learning hub](https://embeddedlaunchpad.com/learn) · [Explore reference designs](https://embeddedlaunchpad.com/reference-designs) · [Find documentation](https://embeddedlaunchpad.com/docs)
-
-## Teaching or working through a lab?
-
-- **Educators** can explore the [university programme](https://embeddedlaunchpad.com/universities) for paired traditional and AI-assisted exercises.
-- **Students** can follow the [ZUBoard lab sequence](https://embeddedlaunchpad.com/docs/zuboard-1cg-course-labs) from tool setup through hardware, software and Linux.
-- **Stuck on a design?** [Ask the community](https://embeddedlaunchpad.com/questions). Include your board, tool version, what you expected and what you saw.
+[Explore the university programme](https://embeddedlaunchpad.com/universities) · [Ask the community](https://embeddedlaunchpad.com/questions)
