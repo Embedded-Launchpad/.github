@@ -12,13 +12,22 @@ Choose your board to find a course, or follow the same digital signal processing
 | --- | --- | --- |
 | Explorer Board | Artix UltraScale+ AU7P | [DSP](https://github.com/Embedded-Launchpad/DSP-Course/tree/main/Explorer) |
 | AUBoard 15P | Artix UltraScale+ AU15P | [AUBoard 15P Labs](https://github.com/Embedded-Launchpad/AU-Board-Course) · [DSP](https://github.com/Embedded-Launchpad/DSP-Course/tree/main/AU) |
-| ZUBoard 1CG | Zynq UltraScale+ MPSoC ZU1CG | [ZUBoard 1CG Labs](https://github.com/Embedded-Launchpad/ZU-Board-Course) · [DSP](https://github.com/Embedded-Launchpad/DSP-Course/tree/main/ZU) |
+| ZUBoard 1CG | Zynq UltraScale+ MPSoC ZU1CG | [Technical Training](https://github.com/Embedded-Launchpad/ZU-Technical-Training) · [ZUBoard 1CG Labs](https://github.com/Embedded-Launchpad/ZU-Board-Course) · [DSP](https://github.com/Embedded-Launchpad/DSP-Course/tree/main/ZU) |
 | Astria S7-50 | Spartan-7 S7-50 | [DSP](https://github.com/Embedded-Launchpad/DSP-Course/tree/main/Astria_S7_50) |
 | Astria S7-6 | Spartan-7 S7-6 | [DSP](https://github.com/Embedded-Launchpad/DSP-Course/tree/main/Astria_S7_6) |
 
 ## Courses
 
-The three course repositories are private. Sign in with the GitHub account that has course access to open them. The board guides below are public.
+The course repositories are private. Sign in with the GitHub account that has course access to open them. The board guides below are public.
+
+### ZUBoard 1CG Technical Training
+
+**9 hardware labs · 10 software labs · Vivado and Vitis 2026.2**
+
+1. **[Hardware labs](https://github.com/Embedded-Launchpad/ZU-Technical-Training/tree/main/HW)** — Start with [HW0 setup (PDF)](https://github.com/Embedded-Launchpad/ZU-Technical-Training/blob/main/HW/PDF/HW00.pdf). Configure the Zynq MPSoC, transfer data with DMA and debug a custom PWM controller that drives an RGB LED.
+2. **[Software labs](https://github.com/Embedded-Launchpad/ZU-Technical-Training/tree/main/SW)** — Finish HW8 and export the hardware archive (XSA) with the bitstream before starting [SW1 (PDF)](https://github.com/Embedded-Launchpad/ZU-Technical-Training/blob/main/SW/PDF/SW01.pdf). Build standalone Cortex-A53 applications, boot from an SD card and read temperature and pressure sensors over I²C and SPI.
+
+[Open ZU Technical Training](https://github.com/Embedded-Launchpad/ZU-Technical-Training)
 
 ### DSP Course
 
