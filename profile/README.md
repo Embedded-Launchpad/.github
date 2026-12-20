@@ -10,11 +10,11 @@ Choose your board to find a course, or follow the same digital signal processing
 
 | Board | AMD device | Courses |
 | --- | --- | --- |
-| Explorer Board | Artix UltraScale+ AU7P | [DSP](#dsp-course) |
-| AUBoard 15P | Artix UltraScale+ AU15P | [AUBoard 15P Labs](#auboard-15p-labs) · [DSP](#dsp-course) |
-| ZUBoard 1CG | Zynq UltraScale+ MPSoC ZU1CG | [ZUBoard 1CG Labs](#zuboard-1cg-labs) · [DSP](#dsp-course) |
-| Astria S7-50 | Spartan-7 S7-50 | [DSP](#dsp-course) |
-| Astria S7-6 | Spartan-7 S7-6 | [DSP](#dsp-course) |
+| Explorer Board | Artix UltraScale+ AU7P | [DSP](https://github.com/Embedded-Launchpad/DSP-Course/tree/main/Explorer) |
+| AUBoard 15P | Artix UltraScale+ AU15P | [AUBoard 15P Labs](https://github.com/Embedded-Launchpad/AU-Board-Course) · [DSP](https://github.com/Embedded-Launchpad/DSP-Course/tree/main/AU) |
+| ZUBoard 1CG | Zynq UltraScale+ MPSoC ZU1CG | [ZUBoard 1CG Labs](https://github.com/Embedded-Launchpad/ZU-Board-Course) · [DSP](https://github.com/Embedded-Launchpad/DSP-Course/tree/main/ZU) |
+| Astria S7-50 | Spartan-7 S7-50 | [DSP](https://github.com/Embedded-Launchpad/DSP-Course/tree/main/Astria_S7_50) |
+| Astria S7-6 | Spartan-7 S7-6 | [DSP](https://github.com/Embedded-Launchpad/DSP-Course/tree/main/Astria_S7_6) |
 
 ## Courses
 
@@ -26,7 +26,7 @@ The three course repositories are private. Sign in with the GitHub account that 
 
 Generate your first signal, explore fixed-point arithmetic and build filters and frequency analysers. Simulate your VHDL, check timing in Vivado IP Integrator and use Python to compare FPGA outputs with expected results.
 
-[Open the DSP course](https://github.com/Embedded-Launchpad/DSP-Course) · [Explorer USB-C setup](https://embeddedlaunchpad.com/docs/an002-explorer-usb-c-power-programming)
+[Open the DSP course](https://github.com/Embedded-Launchpad/DSP-Course) · [Start here (PDF)](https://github.com/Embedded-Launchpad/DSP-Course/blob/main/00_Start_Here.pdf) · [Explorer USB-C setup](https://embeddedlaunchpad.com/docs/an002-explorer-usb-c-power-programming)
 
 ### AUBoard 15P Labs
 
@@ -34,7 +34,7 @@ Generate your first signal, explore fixed-point arithmetic and build filters and
 
 Start by inverting an image over Ethernet. Explore QSPI recovery, measure an SFP+ loopback, test FMC GPIO, pass video through HDMI and build a PCIe Gen4 endpoint.
 
-[Open the AUBoard course](https://github.com/Embedded-Launchpad/AU-Board-Course) · [GTH transceiver guide](https://embeddedlaunchpad.com/docs/an004-auboard-gth-bring-up)
+[Open the AUBoard course](https://github.com/Embedded-Launchpad/AU-Board-Course) · [Start here (PDF)](https://github.com/Embedded-Launchpad/AU-Board-Course/blob/main/00_Start_Here.pdf) · [GTH transceiver guide](https://embeddedlaunchpad.com/docs/an004-auboard-gth-bring-up)
 
 ### ZUBoard 1CG Labs
 
@@ -42,7 +42,7 @@ Start by inverting an image over Ethernet. Explore QSPI recovery, measure an SFP
 
 Access FPGA block RAM from the processor, read the board temperature and control an RGB LED from a push button. Build a stopwatch with an AXI Timer, then process images over Gigabit Ethernet.
 
-[Open the ZUBoard course](https://github.com/Embedded-Launchpad/ZU-Board-Course) · [ZUBoard setup and tools](https://embeddedlaunchpad.com/docs/zuboard-1cg-course-labs)
+[Open the ZUBoard course](https://github.com/Embedded-Launchpad/ZU-Board-Course) · [Start here (PDF)](https://github.com/Embedded-Launchpad/ZU-Board-Course/blob/main/00_Start_Here.pdf) · [ZUBoard setup and tools](https://embeddedlaunchpad.com/docs/zuboard-1cg-course-labs)
 
 ## Two ways to learn
 
