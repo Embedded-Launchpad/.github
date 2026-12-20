@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="150" viewBox="0 0 1080 150">
+<title>Embedded Launchpad</title>
+<rect width="1080" height="150" rx="18" fill="#09213d"/>
+<g transform="translate(36 32) scale(1.3)"> <path d="M32 8c7.5 6 11 15.5 11 25v6l6 7v5l-9-4-2 4H26l-2-4-9 4v-5l6-7v-6c0-9.5 3.5-19 11-25z" fill="#fff"></path> <circle cx="32" cy="29" r="4.5" fill="#0A6EB4"></circle> <path d="M27 52h10l-5 8z" fill="#F28C00"></path> </g>
+<text x="138" y="93" font-family="Arial, sans-serif" font-size="54" letter-spacing="-1.5" font-weight="700" fill="white">Embedded <tspan fill="#69caff">Launchpad</tspan></text>
+<g fill="none" stroke-width="4" stroke-linejoin="round">
+<path stroke="#69caff" d="M780 65h40V35h44v30h44V35h44v30h44V35h44v30h40"/>
+<path stroke="#f39923" d="M780 114h84V84h88v30h88V84h40"/>
+</g></svg>
